@@ -1,5 +1,5 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE:4-11-26
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -11,37 +11,55 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+1. Open Autodesk Fusion 360 and create a new design.
+2. Select Sketch → Create Sketch and choose the Front (XZ) Plane.
+  <img width="296" height="370" alt="image" src="https://github.com/user-attachments/assets/54828e85-544f-4ce1-9213-5154410a350d" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+3. Select the Line tool and draw the vertical centreline, which will be used as the 
+axis of revolution.
+<img width="410" height="513" alt="image" src="https://github.com/user-attachments/assets/80a117e4-9eda-477e-9ec4-4a4161e14ea0" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+4. Draw the bottom base portion of the glass using the Line tool. Set the horizontal 
+dimension to 1.366m.
+5. Give the bottom base a thickness of 0.148m and draw the remaining connecting 
+line segments.
+6. Draw the vertical stem portion of the glass with a height of 1.501m.
+7. Draw the upper bowl portion by using the Arc tool to create the required curved 
+profile.
+8. Apply the inner curved radius as 2.113m and the outer curved radius as 2.261m.
+9. Set the upper portion center point dimensions according to 0.721 inches and 
+0.148m.
+10.Set the vertical distance of the upper portion center point to 1.986m and maintain 
+the overall height of the profile as 3.520m.
+11.Set the remaining horizontal portion to 0.123m.
+12.Click Finish Sketch after completing the cross-sectional profile.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="261" height="326" alt="image" src="https://github.com/user-attachments/assets/a5b4b72a-469c-4eda-9d8b-91e05c4a1151" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+13.Select Create → Revolve from the Solid toolbar.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+<img width="454" height="806" alt="image" src="https://github.com/user-attachments/assets/e16306fe-ba8f-4f7f-9f41-d2ca96605d00" />
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
+14.Select the closed sketch profile and choose the vertical centreline as the axis of 
+revolution.
 
-7.Use extrude option to convert 3D model from sketch
+15.Set the revolution angle to 360 degrees and select the appropriate operation.
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+16.Click OK to generate the 3D model.
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+17.After Finishing the sketch ,Click File>New>Drawing to create a drawing file.
 
-## INPUT:
+18.Place the required views of the projection and Mark the dimensions.
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+OUTPUT:
+
 
 ## OUTPUT:
+<img width="947" height="677" alt="image" src="https://github.com/user-attachments/assets/65d71dce-614c-4179-a103-cb228c520a72" />
+<img width="909" height="633" alt="image" src="https://github.com/user-attachments/assets/55793b91-a2ee-4757-8540-be47ff0be1fc" />
+
+
 
 
 ## RESULT:
